@@ -1,0 +1,15 @@
+:PROPERTIES:
+:ID:       2f3aad41-ab03-4e3f-a647-5c8346326dd8
+:END:
+#+title: Gamal Abdel Nasser
+
+
+Premier van [[id:6ed4b8a9-f665-4392-a065-68179c59ee8b][Egypte]]. Hij volgde [[id:2bf6e357-1917-43d2-8828-d69ac12400b8][Ali Mohammad Naguib]] op.
+Een van deleiders binnen de [[id:a7188d10-7896-4d9b-9ac0-9bf5ffffb41a][Free Officers]]
+
+| Geboren    | Begin Termijn | Eind Termijn | Overleden |
+|------------+---------------+--------------+-----------|
+| 1918/01/15 |               |              |           |
+|            |          1954 |         1970 |           |
+|            |               |              | 1970/0928 |
+|            |               |              |           |

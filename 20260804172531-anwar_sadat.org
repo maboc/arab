@@ -6,6 +6,13 @@
 #+title: Anwar Sadat
 #+filetags: :Egypte:
 
-President van Egypte 1970-1981
+Onderdeel van de [[id:a7188d10-7896-4d9b-9ac0-9bf5ffffb41a][Free Officers]]
 
-Geboren 1918/12/25 Overleden 1981/10/6
+President van [[id:6ed4b8a9-f665-4392-a065-68179c59ee8b][Egypte]] 1970-1981
+
+| Geboren    | Begin Termijn | Eind Termijn | Overleden |
+|------------+---------------+--------------+-----------|
+| 1918/12/25 |               |              |           |
+|            |          1970 |         1981 |           |
+|            |               |              | 1981/10/6 |
+|            |               |              |           |

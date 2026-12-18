@@ -3,10 +3,13 @@
 :END:
 #+title: Benjamin Netanyahu
 
-Voormalig ambassadeur en huidig premier van [[id:d6fd72b5-444e-4be8-8ab5-6777d5ee8ea0][Israel]]
+Voormalig ambassadeur en premier van [[id:d6fd72b5-444e-4be8-8ab5-6777d5ee8ea0][Israel]]
 
 Ambassadeur in de USA 1984 - 1988
 
-Premier 1996 - 1999
-        2009 - 2021
-	2022 -
+| Geboren    | Begin Termijn | Eind Termijn | Overleden |
+|------------+---------------+--------------+-----------|
+| 1949/10/21 |               |              |           |
+|            |          1996 |         1999 |           |
+|            |          2009 |         2921 |           |
+|            |          2022 |         2026 |           |

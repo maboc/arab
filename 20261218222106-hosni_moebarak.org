@@ -1,0 +1,13 @@
+:PROPERTIES:
+:ID:       5db95074-442c-4be1-ba5e-6e1fbe4bca20
+:END:
+#+title: Hosni Moebarak
+
+Premier van [[id:6ed4b8a9-f665-4392-a065-68179c59ee8b][Egypte]]
+
+| Geboren    | Begin Termijn | Eind Termijn | Overleden  |
+|------------+---------------+--------------+------------|
+| 1928/05/04 |               |              |            |
+|            |          1981 |         2011 |            |
+|            |               |              | 2020/02/25 |
+|            |               |              |            |

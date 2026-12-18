@@ -5,12 +5,16 @@
 
 Lijst van leiders (in de breedste zin van het woord)
 
-| Leider       | Start periode | Eind periode |
-|--------------+---------------+--------------|
-| [[id:e66a07b2-d439-4b0f-a9e2-472964443102][Muhammad Ali]] |               |         1848 |
-| [[id:26854881-0ce9-4acc-b7ff-7089fa9bed7a][Abbas Pasha]]  |          1848 |         1854 |
-| [[id:189b01f6-d06b-4488-84ca-caf9c82886b1][Said Pasha]]   |          1854 |         1863 |
-| [[id:e0ea22db-54c7-4618-8c99-845d3ddf23a9][Ismail Pasha]] |          1863 |         1879 |
-|              |               |              |
+| Leider          | Start periode | Eind periode |
+|-----------------+---------------+--------------|
+| [[id:e66a07b2-d439-4b0f-a9e2-472964443102][Muhammad Ali]]    |               |         1848 |
+| [[id:26854881-0ce9-4acc-b7ff-7089fa9bed7a][Abbas Pasha]]     |          1848 |         1854 |
+| [[id:189b01f6-d06b-4488-84ca-caf9c82886b1][Said Pasha]]      |          1854 |         1863 |
+| [[id:e0ea22db-54c7-4618-8c99-845d3ddf23a9][Ismail Pasha]]    |          1863 |         1879 |
+| Koning Foead I  |          1917 |         1936 |
+| [[id:e53fc834-7e25-484d-a273-708ffbba56e3][Koning Farouk I]] |          1936 |         1952 |
+| [[id:e44a0002-2c43-4277-a92f-24b16d3d0987][Anwar Sadat]]     |          1970 |         1981 |
+| [[id:5db95074-442c-4be1-ba5e-6e1fbe4bca20][Hosni Moebarak]]  |          1981 |         2011 |
+|                 |               |              |
 
 
