@@ -3,10 +3,10 @@
 :TIMELINE_START: 1970
 :TIMELINE_END: 1981
 :END:
-#+title: Anwar Sadat
+#+title: Anwar Al Sadat
 #+filetags: :Egypte:
 
-Onderdeel van de [[id:a7188d10-7896-4d9b-9ac0-9bf5ffffb41a][Free Officers]]
+Een van de leidende figuren van de [[id:a7188d10-7896-4d9b-9ac0-9bf5ffffb41a][Free Officers]]
 
 President van [[id:6ed4b8a9-f665-4392-a065-68179c59ee8b][Egypte]] 1970-1981
 

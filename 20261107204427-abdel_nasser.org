@@ -3,3 +3,13 @@
 :END:
 #+title: Abdel Nasser
 
+Eerste Premier van het "nieuwe" [[id:6ed4b8a9-f665-4392-a065-68179c59ee8b][Egypte]]. Hiervoor was [[id:e53fc834-7e25-484d-a273-708ffbba56e3][Koning Farouk I]] de baas in Egypte.
+
+Gamal Abdel Nasser behoorde tot de [[id:a7188d10-7896-4d9b-9ac0-9bf5ffffb41a][Free Officers]].
+
+| geboren    | Begin Termijn | Eind Termijn | Overleden  |
+|------------+---------------+--------------+------------|
+| 1918/01/15 |               |              |            |
+|            | 1956/06/23    | 1970/09/28   |            |
+|            |               |              | 1970/08/28 |
+|            |               |              |            |
